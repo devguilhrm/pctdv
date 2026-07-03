@@ -1,4 +1,4 @@
-# Totem de Ponto - SENAI (C puro / AVR)
+# Totem de Ponto -  (C / AVR)
 
 Firmware em **C puro** (avr-gcc + avr-libc, sem framework Arduino) para um totem
 de registro de ponto com leitor biométrico e envio via Wi-Fi.
@@ -83,5 +83,3 @@ make flash PORT=/dev/ttyUSB0   # grava na placa (ajuste a porta)
   `esp_enviar_ponto()` em `esp8266.c` se seu backend esperar outro formato
   (form-urlencoded, header de autenticação, etc.).
 
-Qualquer coisa é só chamar — como só vai ser você mesmo mexendo nisso,
-qualquer ajuste no protocolo/servidor eu adapto rapidinho.
